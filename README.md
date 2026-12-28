@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0143-reorder-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0144-binary-tree-preorder-traversal) |
 | [0856-score-of-parentheses](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0856-score-of-parentheses) |
 ## Bracket Sequences
 |  |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0098-validate-binary-search-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/1254-number-of-closed-islands) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0098-validate-binary-search-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -269,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0098-validate-binary-search-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Lakshay-001/LeetCode-Grind/tree/master/0144-binary-tree-preorder-traversal) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
